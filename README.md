@@ -1,32 +1,47 @@
-# Mo' Creatures for Horizon
+# Mo’ Creatures for Horizon
 
-An unofficial native Horizon port of DrZhark's Mo' Creatures, based in part on Mo' Creatures Extended. Encounter wildlife, aquatic creatures, fantasy mounts and classic monsters. The port registers 289 living mob and form IDs, including variants and alternate forms, not 289 distinct species.
+**Wildlife, mythical mounts, and monsters for Minecraft 26.3 on Horizon.**
 
-## Gallery
+[**Download v0.11.0 (.hmod)**](https://github.com/TustMeImLying/mocreatures-horizon/releases/download/v0.11.0/mocreatures_horizon-0.11.0.hmod) · [Install](#install) · [Full gallery](gallery/README.md) · [Release notes](https://github.com/TustMeImLying/mocreatures-horizon/releases/tag/v0.11.0)
 
-![Land mobs from the standalone test](gallery/03-ground.png)
+![In-game lineup of elephants, birds, wyverns, and other Mo’ Creatures forms](gallery/04-ground.png)
 
-[See the ten screenshots and the full mob roster](gallery/README.md).
+An unofficial port of [DrZhark’s Mo’ Creatures](https://www.curseforge.com/minecraft/mc-mods/mo-creatures), based in part on [Mo’ Creatures Extended](https://github.com/Elite-Modding-Team/MoCreaturesExtended/tree/d98aa8773c25026e404421168d5e53280aef2ba6).
+
+## What’s in the mod
+
+- **Wildlife on land and in water.** Bears, elephants, birds, dolphins, jellyfish, and more.
+- **Fantasy creatures and mounts.** Find wyverns, fairy horses, and other forms alongside classic mobs such as wraiths.
+- **289 registered living mob and form IDs**, including colors, variants, and alternate forms.
+
+## From the game
+
+| Life underwater | Fantasy mounts and wildlife |
+| :-- | :-- |
+| [![Dolphins, fish, and jellyfish in a shallow pool](gallery/01-water.png)](gallery/01-water.png) | [![Zebras, wyverns, wolves, and other creatures](gallery/10-ground.png)](gallery/10-ground.png) |
+
+These are real in-game screenshots from the Windows standalone test. [See all 10 images and find each mob in the roster](gallery/README.md).
 
 ## Install
 
-Use the Horizon launcher and its native-mod support for Minecraft 26.3, Horizon revision 8f83e5c85ae3b9a117f742e8d91170c5c9080a06. This .hmod is a native source package: Horizon builds it with the matching signed SDK. It is not a Forge, Fabric or NeoForge JAR. Native code runs with your permissions; install only from a source you trust.
+1. Use the Horizon launcher with native mod support for **Minecraft 26.3**, engine revision **`8f83e5c`**.
+2. Download [`mocreatures_horizon-0.11.0.hmod`](https://github.com/TustMeImLying/mocreatures-horizon/releases/download/v0.11.0/mocreatures_horizon-0.11.0.hmod) and add it as a native Horizon mod. The launcher builds it with the matching signed SDK.
+3. Launch the game. No All The Vibes pack is required. Standalone keeps the default spawn weights.
 
-Standalone uses the port's default spawn weights. The All The Vibes pack can configure different spawn weights; it is not required.
+This is a native source package, not a Forge, Fabric, or NeoForge JAR. Native mods run with your permissions. [Horizon registry submission](https://github.com/horizon-rust/horizon-mods/pull/1980).
 
-## What was verified
+<details>
+<summary>Compatibility and test notes</summary>
 
-On Windows, a clean one-mod build loaded on both ends of a private loopback session. A player joined, all 289 registered living mob/form IDs summoned, and a Wild Turkey survived a world save and restart. The same source is used in All The Vibes release 1796860019, where join, save and Wild Turkey spawn were also checked. A dedicated Linux standalone run and full upstream behavior parity have not been verified.
+- **Windows standalone:** Clean one-mod client and server started. Join, all 289 summons, and save/restart persistence verified.
+- **All The Vibes:** Same source in release 1796860019; targeted join, save, and Wild Turkey spawn verified.
+- **Not yet verified:** Linux standalone and full upstream behavior parity.
+- **Known difference:** Wild Turkey has 6 health instead of 8, movement speed 0.29 instead of 0.25, and stock chicken sound events.
 
-The Wild Turkey differs from Extended: 6 rather than 8 health, movement speed 0.29 rather than 0.25, and stock chicken sound events.
+Exact Horizon revision: `8f83e5c85ae3b9a117f742e8d91170c5c9080a06`.
 
-## Upstream and licenses
+</details>
 
-- DrZhark’s Mo’ Creatures: https://www.curseforge.com/minecraft/mc-mods/mo-creatures
-- Mo’ Creatures Extended: https://github.com/Elite-Modding-Team/MoCreaturesExtended/tree/d98aa8773c25026e404421168d5e53280aef2ba6
-- The port source is covered by GPLv3; separately licensed assets keep their own licenses.
-- Legacy team: DrZhark, BlockDaddy, Bloodshot.
-- Extended team and collaborators: ACGaming, IcarussOne, Tomanex, DemonLexe (Alexis Kaufman), xJon.
-- Other upstream credits: Dockter, Daveyx0 (see Filch below), MCThe_Paragon (Malcolm Riley), crazyspacekid, Rozmir_Rohi, Foreck, Deino, Paulu2015. Upstream translators: nocturni, magiczocker10, ACGaming, ESTEBAN1303YT. See pinned upstream’s README for their specific roles.
-- The in-game raw venison icon, assets/mocreatures_horizon/textures/item/raw_venison.png, has the same visible pixels as Malcolm Riley (MCThe_Paragon)'s [food_slab_beef_raw.png](https://github.com/malcolmriley/unused-textures/blob/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items/food_slab_beef_raw.png), reused under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The port renamed and repackaged the PNG as a raw venison icon; visible pixels were not changed. This asset remains under its own license; see NOTICE-CC-BY-4.0.txt.
-- Filch Lizard concept and behavior lineage: Daveyx0’s [Primitive Mobs](https://www.curseforge.com/minecraft/mc-mods/primitive-mobs/license), as included in Mo’ Creatures Extended. The Horizon port uses a native Rust implementation for the four variants (Badlands, Desert, Savanna and Wyvern). This credit does not relicense upstream work.
+## Credits and license
+
+Original mod by DrZhark and the Mo’ Creatures team. See the [full upstream and contributor credits](CREDITS.md), including Daveyx0’s Primitive Mobs / Filch Lizard and Malcolm Riley’s raw venison icon. The port source is [GPLv3](LICENSE); the separately licensed icon is [CC BY 4.0](NOTICE-CC-BY-4.0.txt). Unofficial fan port, not affiliated with Mojang or the Horizon project.
