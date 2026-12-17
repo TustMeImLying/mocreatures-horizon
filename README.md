@@ -2,21 +2,15 @@
 
 An unofficial native Horizon port of DrZhark's Mo' Creatures, based in part on Mo' Creatures Extended. Encounter wildlife, aquatic creatures, fantasy mounts and classic monsters. The port registers 289 living mob and form IDs, including variants and alternate forms, not 289 distinct species.
 
-## Gallery
-
-![Land mobs from the standalone test](gallery/03-ground.png)
-
-[See the ten screenshots and the full mob roster](gallery/README.md).
-
 ## Install
 
-Use the Horizon launcher and its native-mod support for Minecraft 26.3, Horizon revision 8f83e5c85ae3b9a117f742e8d91170c5c9080a06. This .hmod is a native source package: Horizon builds it with the matching signed SDK. It is not a Forge, Fabric or NeoForge JAR. Native code runs with your permissions; install only from a source you trust.
+Use the Horizon launcher and its native-mod support for Minecraft 26.3, Horizon revision 7ec3f5b46c2cd06bff377e8080bffef3e7edff19. This .hmod is a native source package: Horizon builds it with the matching signed SDK. It is not a Forge, Fabric or NeoForge JAR. Native code runs with your permissions; install only from a source you trust.
 
 Standalone uses the port's default spawn weights. The All The Vibes pack can configure different spawn weights; it is not required.
 
 ## What was verified
 
-On Windows, a clean one-mod build loaded on both ends of a private loopback session. A player joined, all 289 registered living mob/form IDs summoned, and a Wild Turkey survived a world save and restart. The same source is used in All The Vibes release 1796860019, where join, save and Wild Turkey spawn were also checked. A dedicated Linux standalone run and full upstream behavior parity have not been verified.
+The native source compiled against the exact December 13 Nightly SDK. In Windows standalone offline developer testing, 32 distinct mob and variant IDs appeared across two fresh worlds without summon commands. Boar, anchovy and blue bird survived save/reload in a separate command-spawn test; natural boar and blue bird spawns remain unverified. Full-pack, signed-runtime gameplay and Linux play have not been verified for this release.
 
 The Wild Turkey differs from Extended: 6 rather than 8 health, movement speed 0.29 rather than 0.25, and stock chicken sound events.
 
